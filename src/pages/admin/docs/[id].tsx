@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import { createClient } from '@supabase/supabase-js';
 import { useNavigate, useParams } from 'react-router-dom';
 import MDEditor from '@uiw/react-md-editor';
-import { ArrowLeft, Save, Eye, FileText, Trash2 } from 'lucide-react';
+import { FiArrowLeft, FiSave, FiEye, FiFileText, FiTrash2 } from 'react-icons/fi';
 
 // Supabase configuration - replace with your actual values
 const SUPABASE_URL = process.env.REACT_APP_SUPABASE_URL || 'your-supabase-url';
@@ -222,7 +222,7 @@ const EditDocument: React.FC = () => {
                   onClick={() => navigate('/admin')}
                   className="flex items-center text-gray-600 hover:text-gray-900"
                 >
-                  <ArrowLeft className="w-5 h-5 mr-2" />
+                  <FiArrowLeft className="w-5 h-5 mr-2" />
                   Back to Admin
                 </button>
                 <div className="h-6 w-px bg-gray-300" />
@@ -238,7 +238,7 @@ const EditDocument: React.FC = () => {
                       : 'text-gray-600 hover:bg-gray-100'
                   }`}
                 >
-                  <Eye className="w-4 h-4 mr-2" />
+                  <FiEye className="w-4 h-4 mr-2" />
                   {previewMode ? 'Edit' : 'Preview'}
                 </button>
                 
@@ -247,7 +247,7 @@ const EditDocument: React.FC = () => {
                   disabled={loading}
                   className="flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md hover:bg-gray-50 disabled:opacity-50"
                 >
-                  <Save className="w-4 h-4 mr-2" />
+                  <FiSave className="w-4 h-4 mr-2" />
                   Save Draft
                 </button>
                 
@@ -256,7 +256,7 @@ const EditDocument: React.FC = () => {
                   disabled={loading}
                   className="flex items-center px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-md hover:bg-blue-700 disabled:opacity-50"
                 >
-                  <FileText className="w-4 h-4 mr-2" />
+                  <FiFileText className="w-4 h-4 mr-2" />
                   Publish
                 </button>
                 
@@ -265,7 +265,7 @@ const EditDocument: React.FC = () => {
                   disabled={loading}
                   className="flex items-center px-4 py-2 text-sm font-medium text-red-700 bg-white border border-red-300 rounded-md hover:bg-red-50 disabled:opacity-50"
                 >
-                  <Trash2 className="w-4 h-4 mr-2" />
+                  <FiTrash2 className="w-4 h-4 mr-2" />
                   Delete
                 </button>
               </div>

@@ -146,7 +146,7 @@ const NewDocument: React.FC = () => {
                       : 'text-gray-600 hover:bg-gray-100'
                   }`}
                 >
-                  <Eye className="w-4 h-4 mr-2" />
+                  <FiEye className="w-4 h-4 mr-2" />
                   {previewMode ? 'Edit' : 'Preview'}
                 </button>
                 
@@ -155,7 +155,7 @@ const NewDocument: React.FC = () => {
                   disabled={loading}
                   className="flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md hover:bg-gray-50 disabled:opacity-50"
                 >
-                  <Save className="w-4 h-4 mr-2" />
+                  <FiSave className="w-4 h-4 mr-2" />
                   Save Draft
                 </button>
                 
@@ -164,7 +164,7 @@ const NewDocument: React.FC = () => {
                   disabled={loading}
                   className="flex items-center px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-md hover:bg-blue-700 disabled:opacity-50"
                 >
-                  <FileText className="w-4 h-4 mr-2" />
+                  <FiFileText className="w-4 h-4 mr-2" />
                   Publish
                 </button>
               </div>

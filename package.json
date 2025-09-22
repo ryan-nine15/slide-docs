@@ -15,6 +15,7 @@
     "typecheck": "tsc",
     "sync-docs": "node scripts/sync-docs.js",
     "setup-users": "node scripts/setup-admin-users.js",
+    "setup": "node scripts/initial-setup.js",
     "dev": "npm run sync-docs && docusaurus start"
   },
   "dependencies": {
